@@ -12,7 +12,7 @@
 # 2. Arduino 실습 세팅
 1. Arduino IDE 다운로드 및 설치
 2. ESP32 보드 매니저 추가
-> ESP32 보드를 컴퓨터에서 인식하려면 CP210x USB to UART 드라이버가 필요함.
+> * ESP32 보드를 컴퓨터에서 인식하려면 CP210x USB to UART 드라이버가 필요함.
 3. 파일(File) > 기본 설정(Preferences) 이동
 4. 추가적인 보드 매니저 URL 입력:https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 5. 도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)에서 ESP32 검색 후 설치
