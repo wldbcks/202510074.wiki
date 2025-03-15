@@ -22,3 +22,5 @@
 7. Blink 코드 실행 
 * Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택
 * 코드 업로드
+
+# 3. ESP32를 활용한 실습
