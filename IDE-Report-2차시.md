@@ -31,6 +31,11 @@
 
 https://github.com/user-attachments/assets/3f0b5fda-cfaa-4b2f-b33d-ebee60819f0c
 
+## 3.2. delay 1000 값
+1. 코드 1000 값 설정
+![1](https://github.com/user-attachments/assets/4b1385fc-33f3-4a9d-83ed-89d7d93a0d69)
+
+
 
 
 
