@@ -24,14 +24,14 @@
 * 코드 업로드
 
 7.1. 코드 예제
-> // 내장 LED가 연결된 핀 번호 설정
+// 내장 LED가 연결된 핀 번호 설정
 int ledPin = 2;
 
-> void setup() {
+void setup() {
 pinMode(ledPin, OUTPUT); // LED 핀을 출력 모드로 설정
 }
 
-> void loop() {
+void loop() {
 digitalWrite(ledPin, HIGH); // LED 켜기
 delay(1000); // 1초 대기
 digitalWrite(ledPin, LOW); // LED 끄기
