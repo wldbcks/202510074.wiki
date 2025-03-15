@@ -17,4 +17,4 @@
 4. 추가적인 보드 매니저 URL 입력:https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 5. 도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)에서 ESP32 검색 후 설치
 6. ESP32 보드 선택 및 코드 작성
-> * 코드를 실행하려면 포트가 필요하다. 포트를 알기 위해선 [CP210x 드라이버](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers)
+> * 코드를 실행하려면 포트가 필요하다. 포트를 알기 위해선 [CP210x 드라이버](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers)가 필요하니 꼭 다운받자.
