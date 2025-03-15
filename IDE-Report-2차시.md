@@ -16,5 +16,23 @@
 3. 파일(File) > 기본 설정(Preferences) 이동
 4. 추가적인 보드 매니저 URL 입력:https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 5. 도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)에서 ESP32 검색 후 설치
-6. ESP32 보드 선택 및 코드 작성
+6. ESP32 보드 선택 
 > * 코드를 실행하려면 포트가 필요하다. 포트를 알기 위해선 [CP210x 드라이버](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers)가 필요하니 꼭 다운받자.
+> * USB-to-UART 연결도 꼭 다시 한번 확인하자 연결하지 않으면 포트 확인이 불가하다.
+7. Blink 코드 실행 
+* Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택
+* 코드 업로드
+7.1. 코드 예제
+> // 내장 LED가 연결된 핀 번호 설정
+int ledPin = 2;
+
+void setup() {
+pinMode(ledPin, OUTPUT); // LED 핀을 출력 모드로 설정
+}
+
+void loop() {
+digitalWrite(ledPin, HIGH); // LED 켜기
+delay(1000); // 1초 대기
+digitalWrite(ledPin, LOW); // LED 끄기
+delay(1000); // 1초 대기
+}
