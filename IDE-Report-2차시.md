@@ -22,7 +22,7 @@
 * Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택
 * 코드 업로드
 
-# 3. ESP32를 활용한 실습 및 오류
+# 3. ESP32를 활용한 실습 🎥
 ## 3.1. delay 500 값
 1. 코드 500 값 설정
 ![2](https://github.com/user-attachments/assets/917c01d8-d0c9-41b7-9aac-9fc5ce7054f4)
