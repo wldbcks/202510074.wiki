@@ -26,6 +26,7 @@
 # 3. ESP32를 활용한 실습
 ## 3.1. delay 500 값
 1.코드 500 값 설정
-![1](https://github.com/user-attachments/assets/300d0db6-29e5-437b-b31e-4e912ae0390e)
+![2](https://github.com/user-attachments/assets/917c01d8-d0c9-41b7-9aac-9fc5ce7054f4)
+
 
 
