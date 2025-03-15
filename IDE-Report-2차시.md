@@ -22,7 +22,7 @@
 7. Blink 코드 실행 
 * Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택
 * 코드 업로드
-7.1. 코드 예제
+* 7.1. 코드 예제
 > // 내장 LED가 연결된 핀 번호 설정
 int ledPin = 2;
 
