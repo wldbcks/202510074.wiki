@@ -22,7 +22,7 @@
 * Arduino IDE에서 "파일(File) > 예제(Examples) > 01.Basics > Blink" 선택
 * 코드 업로드
 
-# 3. ESP32를 활용한 실습
+# 3. ESP32를 활용한 실습 및 오류
 ## 3.1. delay 500 값
 1. 코드 500 값 설정
 ![2](https://github.com/user-attachments/assets/917c01d8-d0c9-41b7-9aac-9fc5ce7054f4)
@@ -36,6 +36,14 @@ https://github.com/user-attachments/assets/3f0b5fda-cfaa-4b2f-b33d-ebee60819f0c
 2. 보드 확인
 
 https://github.com/user-attachments/assets/54953707-22b0-4cd3-b994-8cac7cd30930
+
+## 3.3. 업로드 오류
+delay 값을 설정하고 업로드를 하였지만 오류가 계속 발생하였다. 오류 해결법을 보고 오류 해결을 시도했다.
+* Esp32 보드에는 EN과 BOOT라는 버튼이 있다. 
+
+
+
+
 
 
 
