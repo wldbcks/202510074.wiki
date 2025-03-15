@@ -17,7 +17,4 @@
 4. 추가적인 보드 매니저 URL 입력:https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 5. 도구(Tools) > 보드(Board) > 보드 매니저(Board Manager)에서 ESP32 검색 후 설치
 6. ESP32 보드 선택 및 코드 작성
-> * 도구(Tools) > 보드(Board) > ESP32 Dev Module 선택
-> * 기본 예제 실행: 파일(File) > 예제(Examples) > WiFi > WiFiScan
-> * 업로드 및 실행 후 시리얼 모니터에서 결과 확인
-
+> * 코드를 실행하려면 포트가 필요하다. 포트를 알기 위해선 [CP210x 드라이버](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers)
