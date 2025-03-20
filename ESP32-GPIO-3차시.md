@@ -18,7 +18,7 @@
 * DAC (디지털-아날로그 변환): GPIO25(DAC1), GPIO26(DAC2)
 * 터치 센서: GPIO4, 0, 2, 15, 13, 12, 14, 27, 33, 32
 * PWM 출력: 모든 GPIO에서 사용 가능 (GPIO34~39 제외)
-## 4. ESP32 LED 실습 프로젝트
+## 4. ESP32 LED 실습 프로젝트 📍
 ### 4.1. LED 깜빡이기
 * 회로 연결 하는 법
   * ESP32 GPIO 4 → LED 모듈 S
@@ -32,7 +32,7 @@
 
 https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
 
-### 4.2. 버튼을 활용한 LED 조종 (버튼 눌렀을 때 소등)
+### 4.2. 버튼을 활용한 LED 조종 (버튼 눌렀을 때 소등) 📍
 * 회로 연결 하는 법
   * ESP32 GPIO 4 → LED 모듈 S
   * ESP32 GND → LED 모듈 G
@@ -46,7 +46,7 @@ https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
 
 https://github.com/user-attachments/assets/66a63d1e-7c78-4e94-a505-1c8e0040adee
 
-### 4.3. 버튼을 활용한 LED 조종 (버튼 눌렀을 때 점등)(응용)
+### 4.3. 버튼을 활용한 LED 조종 (버튼 눌렀을 때 점등)(응용) 📍
 * 회로 연결 하는 법은 위에 방법과 같다.
 * 대신 코드를 바꿔야한다.
 > > 버튼을 누를때 LED를 켜지게 하려면 버튼이 LOW일 때 LED를 HIGH로 바꿔준다.
@@ -55,7 +55,7 @@ https://github.com/user-attachments/assets/66a63d1e-7c78-4e94-a505-1c8e0040adee
 
 https://github.com/user-attachments/assets/03bfeeae-ab25-4b1e-9d8a-5ad20a7c473e
 
-## 5. 오류 및 해결
+## 5. 오류 및 해결 📌
 * 아두이노 업로드를 하는데 에러 "Failed uploading" 이 발생하였다. 이를 해결하기 위해 보드 값을 재설정을 하였다 BOOT 버튼을 누른채로 EN버튼 한번 누르면 재설정을 한다. 이를 실행하고 다시 업로드를 하니 해결이 되었다.
 * GPIO 핀 번호 잘 확인하고 연결하자
 * 버튼 연결 상태를 다시 한번 확인하고 실행한다.
