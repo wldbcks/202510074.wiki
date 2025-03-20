@@ -25,7 +25,7 @@
   * ESP32 GND → LED 모듈 G
   * ESP32 3.3V → LED 모듈 V
 ![image](https://github.com/user-attachments/assets/bcc7fd36-0e90-4db3-b879-2b7a93e8a798)
-#### 4.1.1. 출력 코드
+#### 4.1.1. 출력 코드 🖥️
 ![image](https://github.com/user-attachments/assets/ed8808a6-59aa-48a3-91b9-0936114db482)
 
 #### 4.1.2. 결과 📽️
@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
   * ESP32 GPIO 33 → 버튼 모듈 S
   * ESP32 GND → 버튼 모듈 G
  ![image](https://github.com/user-attachments/assets/d49d33a6-704e-48ba-8f46-6e3fb1120d62)
-#### 4.2.1. 출력 코드
+#### 4.2.1. 출력 코드 🖥️
 ![image](https://github.com/user-attachments/assets/1ffec678-1cf6-4fae-b940-ca713dca386b)
 
 #### 4.2.2. 결과 📽️
