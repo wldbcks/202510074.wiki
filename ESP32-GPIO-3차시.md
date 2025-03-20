@@ -28,7 +28,7 @@
 #### 4.1.1. 출력 코드
 ![image](https://github.com/user-attachments/assets/ed8808a6-59aa-48a3-91b9-0936114db482)
 
-결과
+#### 4.1.2. 결과
 
 https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
 
