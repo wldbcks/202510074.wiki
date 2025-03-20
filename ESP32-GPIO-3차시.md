@@ -51,7 +51,10 @@ https://github.com/user-attachments/assets/9b639a34-553c-4f42-8f39-baf54118d523
 * 대신 코드를 바꿔야한다.
 > > 버튼을 누를때 LED를 켜지게 하려면 버튼이 LOW일 때 LED를 HIGH로 바꿔준다.
 
-#### 4.3.1. 출력코드
+#### 4.3.1. 결과
+
+https://github.com/user-attachments/assets/03bfeeae-ab25-4b1e-9d8a-5ad20a7c473e
+
 
 
 
