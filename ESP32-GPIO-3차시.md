@@ -19,7 +19,7 @@
 * 터치 센서: GPIO4, 0, 2, 15, 13, 12, 14, 27, 33, 32
 * PWM 출력: 모든 GPIO에서 사용 가능 (GPIO34~39 제외)
 ## 4. ESP32 LED 실습 프로젝트
-### 4.1. LED 끄고 키기
+### 4.1. LED 깜빡이기
 * 회로 연결 하는 법
   * ESP32 GPIO 4 → LED 모듈 S
   * ESP32 GND → LED 모듈 G
@@ -31,6 +31,25 @@
 #### 4.1.2. 결과
 
 https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
+
+### 4.2. 버튼을 활용한 LED 조종 (버튼 눌렀을 때 소등)
+* 회로 연결 하는 법
+  * ESP32 GPIO 4 → LED 모듈 S
+  * ESP32 GND → LED 모듈 G
+  * ESP32 GPIO 33 → 버튼 모듈 S
+  * ESP32 GND → 버튼 모듈 G
+ ![image](https://github.com/user-attachments/assets/d49d33a6-704e-48ba-8f46-6e3fb1120d62)
+#### 4.2.1. 출력 코드
+![image](https://github.com/user-attachments/assets/88201431-ed12-4d6a-8905-380198a48360)
+
+#### 4.2.2. 결과
+
+https://github.com/user-attachments/assets/9b639a34-553c-4f42-8f39-baf54118d523
+
+### 4.3. 버튼을 활용한 LED 조종 (버튼 눌렀을 때 점등)(응용)
+* 회로 연결 하는 법은 위에 방법과 같다.
+* 대신 코드를 바꿔야한다.
+> > 버튼을 눌렀을 때 LED가 켜지게 하려면 버튼이 LOW일 때 LED를 HIGH로 설정
 
 
 
