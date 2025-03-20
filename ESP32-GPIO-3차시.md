@@ -12,5 +12,10 @@
   * DAC: GPIO 25, 26
 * Wi-Fi 사용 시 제한되는 핀: ADC2 핀 (GPIO 4, 0, 2, 15, 13, 12, 14, 27, 25, 26)
 ![image](https://github.com/user-attachments/assets/c409df84-ea10-4f84-801f-2613aac42eff)
-
+## 3. GPIO 핀 개요
+* 디지털 입출력(GPIO): 기본적인 HIGH/LOW 신호 출력 및 입력
+* ADC (아날로그-디지털 변환): ADC1(0~4095 범위), ADC2(Wi-Fi와 충돌 가능)
+* DAC (디지털-아날로그 변환): GPIO25(DAC1), GPIO26(DAC2)
+* 터치 센서: GPIO4, 0, 2, 15, 13, 12, 14, 27, 33, 32
+* PWM 출력: 모든 GPIO에서 사용 가능 (GPIO34~39 제외)
 
