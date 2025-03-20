@@ -20,5 +20,23 @@
 * PWM 출력: 모든 GPIO에서 사용 가능 (GPIO34~39 제외)
 ## 4. ESP32 LED 실습 프로젝트
 ### 4.1. LED 끄고 키기
-* 
+* 회로 연결 하는 법
+  * ESP32 GPIO 4 → LED 모듈 S
+  * ESP32 GND → LED 모듈 G
+  * ESP32 3.3V → LED 모듈 V
+![image](https://github.com/user-attachments/assets/bcc7fd36-0e90-4db3-b879-2b7a93e8a798)
+* 출력 코드
+#define LED_PIN 4
+
+void setup() {
+  pinMode(LED_PIN, OUTPUT); // LED 핀을 출력으로 설정
+}
+
+void loop() {
+  digitalWrite(LED_PIN, HIGH); // LED 켜기
+  delay(1000); // 1초 대기
+  digitalWrite(LED_PIN, LOW); // LED 끄기
+  delay(1000); // 1초 대기
+}
+
 
