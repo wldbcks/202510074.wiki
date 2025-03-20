@@ -28,7 +28,7 @@
 #### 4.1.1. 출력 코드
 ![image](https://github.com/user-attachments/assets/ed8808a6-59aa-48a3-91b9-0936114db482)
 
-#### 4.1.2. 결과
+#### 4.1.2. 결과 📽️
 
 https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
 
@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
 #### 4.2.1. 출력 코드
 ![image](https://github.com/user-attachments/assets/1ffec678-1cf6-4fae-b940-ca713dca386b)
 
-#### 4.2.2. 결과
+#### 4.2.2. 결과 📽️
 
 https://github.com/user-attachments/assets/66a63d1e-7c78-4e94-a505-1c8e0040adee
 
@@ -51,7 +51,7 @@ https://github.com/user-attachments/assets/66a63d1e-7c78-4e94-a505-1c8e0040adee
 * 대신 코드를 바꿔야한다.
 > > 버튼을 누를때 LED를 켜지게 하려면 버튼이 LOW일 때 LED를 HIGH로 바꿔준다.
 
-#### 4.3.1. 결과
+#### 4.3.1. 결과 📽️
 
 https://github.com/user-attachments/assets/03bfeeae-ab25-4b1e-9d8a-5ad20a7c473e
 
