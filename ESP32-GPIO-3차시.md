@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
 
 #### 4.2.2. 결과
 
-https://github.com/user-attachments/assets/9b639a34-553c-4f42-8f39-baf54118d523
+https://github.com/user-attachments/assets/66a63d1e-7c78-4e94-a505-1c8e0040adee
 
 ### 4.3. 버튼을 활용한 LED 조종 (버튼 눌렀을 때 점등)(응용)
 * 회로 연결 하는 법은 위에 방법과 같다.
