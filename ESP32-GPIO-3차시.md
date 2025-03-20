@@ -55,6 +55,9 @@ https://github.com/user-attachments/assets/66a63d1e-7c78-4e94-a505-1c8e0040adee
 
 https://github.com/user-attachments/assets/03bfeeae-ab25-4b1e-9d8a-5ad20a7c473e
 
+## 오류 및 해결
+* 아두이노 업로드를 하는데 에러 "Failed uploading" 이 발생하였다. 이를 해결하기 위해 보드 값을 재설정을 하였다 BOOT 버튼을 누른채로 EN버튼 한번 누르면 재설정을 한다. 이를 실행하고 다시 업로드를 하니 해결이 되었다.
+
 
 
 
