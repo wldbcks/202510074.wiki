@@ -25,7 +25,7 @@
   * ESP32 GND → LED 모듈 G
   * ESP32 3.3V → LED 모듈 V
 ![image](https://github.com/user-attachments/assets/bcc7fd36-0e90-4db3-b879-2b7a93e8a798)
-#### 출력 코드
+#### 4.1.1. 출력 코드
 
 
 
