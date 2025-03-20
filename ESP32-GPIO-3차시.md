@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/35b14c8c-3e0c-4a56-82c9-b2ef0d31755e
   * ESP32 GND → 버튼 모듈 G
  ![image](https://github.com/user-attachments/assets/d49d33a6-704e-48ba-8f46-6e3fb1120d62)
 #### 4.2.1. 출력 코드
-![image](https://github.com/user-attachments/assets/88201431-ed12-4d6a-8905-380198a48360)
+![image](https://github.com/user-attachments/assets/1ffec678-1cf6-4fae-b940-ca713dca386b)
 
 #### 4.2.2. 결과
 
@@ -49,7 +49,9 @@ https://github.com/user-attachments/assets/9b639a34-553c-4f42-8f39-baf54118d523
 ### 4.3. 버튼을 활용한 LED 조종 (버튼 눌렀을 때 점등)(응용)
 * 회로 연결 하는 법은 위에 방법과 같다.
 * 대신 코드를 바꿔야한다.
-> > 버튼을 눌렀을 때 LED가 켜지게 하려면 버튼이 LOW일 때 LED를 HIGH로 설정
+> > 버튼을 누를때 LED를 켜지게 하려면 버튼이 LOW일 때 LED를 HIGH로 바꿔준다.
+
+#### 4.3.1. 출력코드
 
 
 
