@@ -11,5 +11,6 @@
   * PWM: GPIO 0-19, 21-23, 25-27, 32-33
   * DAC: GPIO 25, 26
 * Wi-Fi 사용 시 제한되는 핀: ADC2 핀 (GPIO 4, 0, 2, 15, 13, 12, 14, 27, 25, 26)
-![1](https://github.com/user-attachments/assets/669d468f-d308-4eb8-919e-e687113cdbf8)
+![image](https://github.com/user-attachments/assets/c409df84-ea10-4f84-801f-2613aac42eff)
+
 
