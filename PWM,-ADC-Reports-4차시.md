@@ -49,6 +49,18 @@
 
 https://github.com/user-attachments/assets/ed40eab7-b9e2-468f-b81b-8d32db403b43
 
+## 4.2. ADC를 통해 LED 밝기 조절
+### 4.2.1. 출력 코드
+<img width="389" alt="4" src="https://github.com/user-attachments/assets/a93ea56c-d17f-4e3a-a47c-17f408b04f2d" />
+
+
+### 4.2.2. 결과
+
+
+https://github.com/user-attachments/assets/2070f54d-6b3e-4e51-ac8c-13e51696d9a5
+
+
+
 
 
 
