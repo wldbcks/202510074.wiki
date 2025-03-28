@@ -15,4 +15,30 @@
   * 0%: 항상 OFF (출력 0V)
   * 50%: ON/OFF 동일 (출력 평균값 50%)
   * 100%: 항상 ON (출력 최대)
-https://private-user-images.githubusercontent.com/29499419/426831607-cdbcd5db-a548-444c-8adf-af87d34459b2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDMxMjgxMTcsIm5iZiI6MTc0MzEyNzgxNywicGF0aCI6Ii8yOTQ5OTQxOS80MjY4MzE2MDctY2RiY2Q1ZGItYTU0OC00NDRjLThhZGYtYWY4N2QzNDQ1OWIyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzI4VDAyMTAxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWQyZjE3Njc4ZWI2OWNmZTZkNmI1NWFhZmEwNDhhZmJiYjZiOWRiOTdkYWFmMjgxZjhjYjk2NWYzNTM4ZGIzMjUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.ExsMvWmFLPEHYE4TgiCfMDmB6Ch2sKcN8mFC1lLHHnc
+![3](https://github.com/user-attachments/assets/ec5b8240-e66b-4628-9154-dd079fdeeace)
+# 2. DAC란? (Digital-to-Analog Converter)
+* 디지털 신호를 아날로그 신호로 변환하는 장치이다.
+* ESP32는 2개의 8비트 DAC 채널을 제공한다.
+## 2.1. DAC 특징 
+* 내장 DAC 채널: 2개 (DAC1, DAC2)
+* DAC1: GPIO25, DAC2: GPIO26
+* 분해능: 8비트 (0 ~ 255 값 출력, 0V ~ 3.3V 범위)
+* 출력 전압 범위: 0V ~ 3.3V (VDD에 따라 달라짐)
+* 단순한 아날로그 신호 생성 가능 (파형 생성, 전압 제어)
+* PWM 방식과 비교하여 출력이 부드러움
+# 3. ADC란? (Analog-to-digital converter)
+* DAC와는 반대의 역할을 수행한다.
+* 센서값이나 소리 같은 아날로그 신호를 디지털 신호로 변환한다.
+* 방식으로는 병렬비교형과 적분형 등이 있다.
+## 3.1. ADC 특징
+* ADC1: 8개 채널 (GPIO32-GPIO39)
+* ADC2: 10개 채널 (GPIO0, 2, 4, 12-15, 25-27)
+* 분해능(Resolution): 기본 12비트 (0~4095 값 출력, 설정 가능)
+* 입력 전압 범위: 기본 0~3.3V (조정 가능)
+* ADC2는 Wi-Fi와 동시에 사용할 경우 제한됨
+* 노이즈 영향이 크므로 평균값 필터링 필요
+# 4. PWM, ADC를 활용한 실습
+## 4.1. PWM 출력을 이용한 LED 깜빡이기
+
+
+
