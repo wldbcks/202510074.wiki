@@ -40,6 +40,8 @@
 * 노이즈 영향이 크므로 평균값 필터링 필요
 # 4. PWM, ADC를 활용한 실습
 ## 4.1. PWM 출력을 이용한 LED 깜빡이기
+### 4.1.1 활성 코드
+<img width="570" alt="1" src="https://github.com/user-attachments/assets/bf22e073-58ea-4839-b86e-e55293c73049" />
 
 
 
