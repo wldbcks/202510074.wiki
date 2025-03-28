@@ -15,6 +15,7 @@
   * 0%: 항상 OFF (출력 0V)
   * 50%: ON/OFF 동일 (출력 평균값 50%)
   * 100%: 항상 ON (출력 최대)
+
 ![3](https://github.com/user-attachments/assets/ec5b8240-e66b-4628-9154-dd079fdeeace)
 # 2. DAC란? (Digital-to-Analog Converter)
 * 디지털 신호를 아날로그 신호로 변환하는 장치이다.
