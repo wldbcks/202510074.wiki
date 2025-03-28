@@ -45,5 +45,11 @@
 
 [필수!](https://github.com/dhryu60/SmartDevice_2025-1/wiki/4%EC%A3%BC%EC%B0%A8_%EC%95%88%EB%82%B4-:--%60ledcAttachPin%60-%ED%95%A8%EC%88%98-%EB%B3%80%EA%B2%BD-%EA%B4%80%EB%A0%A8)<-- 오류가 자주뜨는 주요 원인 해결법이니 꼭 읽을 것!
 
+### 4.1.2. 결과
+
+https://github.com/user-attachments/assets/ed40eab7-b9e2-468f-b81b-8d32db403b43
+
+
+
 
 
