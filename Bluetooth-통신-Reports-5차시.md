@@ -37,7 +37,31 @@ https://github.com/user-attachments/assets/433e6a76-a2d9-4377-be47-71e4b2803629
 
 # 4. BLE를 사용한 RGB LED 제어
 ## 4.1. 실행 코드
-![5](https://github.com/user-attachments/assets/5074cbc0-1793-44d4-b20a-625ef0da9814)
 ![6](https://github.com/user-attachments/assets/66f9774c-266d-4cda-91b6-6391ff042240)
 ![7](https://github.com/user-attachments/assets/7012d3aa-884d-4722-b54f-6d25a1b42c4b)
+![8](https://github.com/user-attachments/assets/fbaaf12c-7cc5-4c7c-94cc-b13c19068e58)
+
+## 4.2. 실행 결과
+* 빨간색
+![1](https://github.com/user-attachments/assets/48fabe19-9c91-4eb5-8868-d00272fc2bc3)
+결과
+![2](https://github.com/user-attachments/assets/c30ed193-7450-4b45-8fbc-cf66a3d26237)
+
+* 초록색
+![3](https://github.com/user-attachments/assets/e4ec1117-7897-4fd8-b294-57aa88cf0ac9)
+결과
+![4](https://github.com/user-attachments/assets/c12375a1-4f46-422e-933f-7e8f59eb6377)
+
+* 파란색
+![5](https://github.com/user-attachments/assets/83c4683b-701e-4fdf-9b08-06634947e5b2)
+결과
+![6](https://github.com/user-attachments/assets/d8e67776-a67e-4bb9-910c-920652d7ca3b)
+
+* 보라색
+![7](https://github.com/user-attachments/assets/f7de183d-2d92-441d-ade6-993f81b67da1)
+결과
+![8](https://github.com/user-attachments/assets/123bff72-88dd-46be-9f32-8b0d2f165342)
+
+
+
 
