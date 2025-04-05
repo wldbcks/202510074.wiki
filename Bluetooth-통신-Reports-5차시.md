@@ -46,24 +46,44 @@ https://github.com/user-attachments/assets/433e6a76-a2d9-4377-be47-71e4b2803629
 
 ![1](https://github.com/user-attachments/assets/48fabe19-9c91-4eb5-8868-d00272fc2bc3)
 
-결과
+* 결과
 
 ![2](https://github.com/user-attachments/assets/c30ed193-7450-4b45-8fbc-cf66a3d26237)
 
 * 초록색
+
 ![3](https://github.com/user-attachments/assets/e4ec1117-7897-4fd8-b294-57aa88cf0ac9)
-결과
+
+* 결과
+
 ![4](https://github.com/user-attachments/assets/c12375a1-4f46-422e-933f-7e8f59eb6377)
 
 * 파란색
+
 ![5](https://github.com/user-attachments/assets/83c4683b-701e-4fdf-9b08-06634947e5b2)
-결과
+
+* 결과
+
 ![6](https://github.com/user-attachments/assets/d8e67776-a67e-4bb9-910c-920652d7ca3b)
 
 * 보라색
+
 ![7](https://github.com/user-attachments/assets/f7de183d-2d92-441d-ade6-993f81b67da1)
-결과
+
+* 결과
+
 ![8](https://github.com/user-attachments/assets/123bff72-88dd-46be-9f32-8b0d2f165342)
+
+# 5. 오류 및 해결법
+* 1번 실습과 3번 실습에서 코드 실행도 되고 블루투스 연결도 되었는데, 어플에서 인식을 못하는 경우가 발생하였다.
+  * 이를 해결하기 위해서 연결되어있던 ESP 보드 블루투스를 연결해제하고 어플도 지웠다가 다시 깔아서 처음부터 다시 블루투스 연결하고 어플 실행하니 해결이 되었다.
+* ESP 보드에 연결되어있는 선들을 잘 확인하고 블루투스 이름도 잘 확인하여 연결하자.
+
+# 6. 결론
+* 클래식 블루투스와 BLE는 각각의 장단점과 목적에 맞는 활용이 중요하다.
+* 클래식 블루투스는 고속 전송 및 스트리밍 환경에 좋다.
+* BLE는 낮은 전력 소비와 간혈적 통신이 중요한 IoT 기기에 적합한 것 같다.
+
 
 
 
