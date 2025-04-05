@@ -27,4 +27,17 @@ ESP32에서는 클래식 블루투스와 BLE(Bluetooth Low Energy) 이 두 가�
 
 https://github.com/user-attachments/assets/a117ace8-ce12-4fd5-99d6-5884a25e5301
 
+# 3. 클래식 블루투스를 이용하여 LED 제어
+## 3.1. 실행 코드
+![3](https://github.com/user-attachments/assets/559eed2c-de18-4918-b15a-16387c9a37f3)
+## 3.2. 실행 결과
+
+
+https://github.com/user-attachments/assets/433e6a76-a2d9-4377-be47-71e4b2803629
+
+# 4. BLE를 사용한 RGB LED 제어
+## 4.1. 실행 코드
+![5](https://github.com/user-attachments/assets/5074cbc0-1793-44d4-b20a-625ef0da9814)
+![6](https://github.com/user-attachments/assets/66f9774c-266d-4cda-91b6-6391ff042240)
+![7](https://github.com/user-attachments/assets/7012d3aa-884d-4722-b54f-6d25a1b42c4b)
 
