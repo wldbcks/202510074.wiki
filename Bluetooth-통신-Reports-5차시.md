@@ -43,9 +43,11 @@ https://github.com/user-attachments/assets/433e6a76-a2d9-4377-be47-71e4b2803629
 
 ## 4.2. 실행 결과
 * 빨간색
+
 ![1](https://github.com/user-attachments/assets/48fabe19-9c91-4eb5-8868-d00272fc2bc3)
 
 결과
+
 ![2](https://github.com/user-attachments/assets/c30ed193-7450-4b45-8fbc-cf66a3d26237)
 
 * 초록색
