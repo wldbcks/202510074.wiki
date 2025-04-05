@@ -20,3 +20,11 @@
 ESP32에서는 클래식 블루투스와 BLE(Bluetooth Low Energy) 이 두 가지 방식이 사용된다.
 * 클래식 블루투스는 전력소비가 높으며 데이터 전송속도도 높고 연결되는 범위도 길다.
 * 반대로 BLE는 전력소비가 낮고 데이터 전송속도도 낮고 연결되는 범위도 짧다.
+# 2. 텍스트 송수신 실습
+## 2.1. 실행 코드
+![1](https://github.com/user-attachments/assets/23c51e51-9559-480b-9187-452850faad34)
+## 2.1. 실행 결과
+
+https://github.com/user-attachments/assets/a117ace8-ce12-4fd5-99d6-5884a25e5301
+
+
