@@ -38,4 +38,19 @@
 * 간단한 구성
   * 별도의 IP관리나 라우팅 설정 없이도 쉽게 무선 환경 구축 가능하다.
 # 4. 웹서버 구축 실습
-## 4.1. 
+## 4.1. 실행 코드
+![image](https://github.com/user-attachments/assets/cec5d90c-8e5c-428c-b356-927eb827be17)
+
+## 4.2. 결과
+
+https://github.com/user-attachments/assets/269b3b39-9abd-4029-b21a-64f400541ebb
+
+# 5. 내장 LED를 제어하는 웹서버 실습
+## 5.1. 실행 코드
+![image](https://github.com/user-attachments/assets/2ca0e8cd-a6c2-49f6-b6bd-73e86358e5b0)
+![image](https://github.com/user-attachments/assets/3c393bff-4012-4dbb-8ee3-eafe7d326dbe)
+![image](https://github.com/user-attachments/assets/75d7288a-6848-44af-a55d-150b4857e12b)
+
+## 5.2. 결과
+
+https://github.com/user-attachments/assets/bf0f79f7-1f89-4a7f-9a7c-3ede380f785b
