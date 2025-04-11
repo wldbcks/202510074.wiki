@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/269b3b39-9abd-4029-b21a-64f400541ebb
 
 # 5. 내장 LED를 제어하는 웹서버 실습 🌐
 ## 5.1. 실행 코드 📃
-![image](https://github.com/user-attachments/assets/2ca0e8cd-a6c2-49f6-b6bd-73e86358e5b0)
+![image](https://github.com/user-attachments/assets/8d6d9f5c-87ce-4918-a005-9ab574654b6e)
 ![image](https://github.com/user-attachments/assets/3c393bff-4012-4dbb-8ee3-eafe7d326dbe)
 ![image](https://github.com/user-attachments/assets/75d7288a-6848-44af-a55d-150b4857e12b)
 
