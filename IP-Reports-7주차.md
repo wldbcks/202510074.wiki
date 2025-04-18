@@ -24,7 +24,7 @@
 ## 2.1. 회로 연결
 ![image](https://github.com/user-attachments/assets/75d81c83-77f0-4f5f-8f7c-ffd816a50967)
 
-## 2.2. 실행 코드
+## 2.2. 실행 코드 📄
 ![image](https://github.com/user-attachments/assets/b3506f3b-cba2-4dcb-bae2-3b78014fce84)
 
 ## 2.3. 실행 결과 🎥
@@ -32,7 +32,7 @@
 https://github.com/user-attachments/assets/209b06c7-0f91-48d4-bfd8-c1e4c4da04c9
 
 # 3. DHT11 온/습도 제어 실습 (Text Mode) 🔧
-## 3.2. 실행 코드
+## 3.2. 실행 코드 📄
 ![image](https://github.com/user-attachments/assets/e9229050-3e45-4bd2-95bc-3a30034230db)
 ![image](https://github.com/user-attachments/assets/3cb2b8aa-0194-4865-b5c2-0a819bc02509)
 
@@ -43,7 +43,7 @@ https://github.com/user-attachments/assets/62da9f24-4b7f-49f3-88d0-431f3f74ca7c
 
 
 # 4. DHT11 온/습도 제어 실습 (HTML Mode) 🔧
-## 4.1. 실행 코드 
+## 4.1. 실행 코드 📄
 ![image](https://github.com/user-attachments/assets/625914d9-b235-4ae4-955d-3a7821a3c502)
 ![image](https://github.com/user-attachments/assets/48c48371-71fc-4c21-b68b-14e9f391f079)
 ![image](https://github.com/user-attachments/assets/d5ab67f0-7fdc-4a4c-b097-be5779a27a7f)
