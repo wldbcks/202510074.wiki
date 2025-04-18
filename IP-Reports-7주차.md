@@ -60,7 +60,7 @@ https://github.com/user-attachments/assets/51ae09f3-70ac-4aac-8618-9cd64d94f842
 ## 5.1. 실행 결과 🎥
 ![image](https://github.com/user-attachments/assets/983c4e6f-07e7-472a-abe7-2ba72314a373)
 
-6. 오류 및 해결법 📌
+# 6. 오류 및 해결법 📌
 * ngrok를 실행하고 인증키를 써도 에러가 뜬다면 해외결제가 가능한 카드로 ngrok 사이트에서 카드정보를 등록해야한다.
 * 시리얼 모니터에서 주소가 안뜬다면 핫스팟 연결을 끊고 집 와이파이로 연결했다가 다시 핫스팟으로 연결해서 실행하면 나올수도 있다.
   * 아니면 ESP보드에 EN버튼을 한번 누르면 나올수도 있다.
