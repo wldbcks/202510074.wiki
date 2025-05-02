@@ -51,4 +51,15 @@
 * 무상태성
   * 서버는 이전 요청 정보를 기억하지 않는다.
   * 로그인 정보 유지 등은 쿠키, 세션으로 처리한다.
+# 3. 초음파 센서를 이용한 거리 측정 실습
+## 3.1. 회로 연결
+![image](https://github.com/user-attachments/assets/0291b0c3-75ef-493b-a916-5892eb9a6d82)
+
+## 3.2. 실행 코드
+![image](https://github.com/user-attachments/assets/ae68b4e9-f18c-44c6-8376-dc5fb1729737)
+## 3.3. 실습 결과
+
+https://github.com/user-attachments/assets/0a1e3d2b-fc9c-49fe-9bc2-c9bc1b66ab67
+
+
 
