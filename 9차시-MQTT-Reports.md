@@ -51,7 +51,7 @@
 * 무상태성
   * 서버는 이전 요청 정보를 기억하지 않는다.
   * 로그인 정보 유지 등은 쿠키, 세션으로 처리한다.
-# 3. 초음파 센서를 이용한 거리 측정 실습
+# 3. 초음파 센서를 이용한 거리 측정 실습 🔧
 ## 3.1. 회로 연결
 ![image](https://github.com/user-attachments/assets/0291b0c3-75ef-493b-a916-5892eb9a6d82)
 
@@ -61,7 +61,7 @@
 
 https://github.com/user-attachments/assets/0a1e3d2b-fc9c-49fe-9bc2-c9bc1b66ab67
 
-# 4. 초음파 센서 값 Publish 실습
+# 4. 초음파 센서 값 Publish 실습 🔧
 ## 4.1. 실행 코드 📃
 * 📌**주의! 라이브러리 PubSubclient by Nick O'Leary 설치를 먼저 해야함!**
 
@@ -74,7 +74,7 @@ https://github.com/user-attachments/assets/0a1e3d2b-fc9c-49fe-9bc2-c9bc1b66ab67
 
 https://github.com/user-attachments/assets/ceca6c70-eda4-44c0-bd8c-6ecad0b3c87c
 
-# 5. 능동 부저 제어 실습
+# 5. 능동 부저 제어 실습 🔧
 ## 5.1. 회로 연결
 ![image](https://github.com/user-attachments/assets/9f6cc9ac-121f-41b3-9fd2-923aeb2e5fa4)
 ## 5.2. 실행 코드 📃
@@ -85,7 +85,7 @@ https://github.com/user-attachments/assets/321a76b6-f294-4e46-9ad3-60c345209e8e
 
 * 📌**소리 필수!** 
 
-# 6. 능동 부저 Subscriber 실습
+# 6. 능동 부저 Subscriber 실습 🔧
 ## 6.1. 실행 코드 📃
 ![image](https://github.com/user-attachments/assets/2f017daa-8153-4093-a54a-fa304ed97f56)
 ![image](https://github.com/user-attachments/assets/8eacc7fd-e771-4704-80d7-2e59c45f0b04)
