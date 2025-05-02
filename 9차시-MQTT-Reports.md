@@ -61,5 +61,44 @@
 
 https://github.com/user-attachments/assets/0a1e3d2b-fc9c-49fe-9bc2-c9bc1b66ab67
 
+# 4. 초음파 센서 값 Publish 실습
+## 4.1. 실행 코드
+* **주의! 라이브러리 PubSubclient by Nick O'Leary 설치를 먼저 해야함!**
 
+![image](https://github.com/user-attachments/assets/6c3ad358-682c-4f14-825b-51762fe0abf7)
+![image](https://github.com/user-attachments/assets/a1c4890c-acce-41fc-a6c1-090d00d2a15d)
+![image](https://github.com/user-attachments/assets/22bb2c2c-c059-4a71-9904-8bead99235aa)
+## 4.2. 실습 결과
+![image](https://github.com/user-attachments/assets/48ddf809-b43c-4c4a-a2ad-7f0d1c9b7028)
+![image](https://github.com/user-attachments/assets/9b91b060-12b6-44c8-b681-224b2115cfda)
 
+https://github.com/user-attachments/assets/ceca6c70-eda4-44c0-bd8c-6ecad0b3c87c
+
+# 5. 능동 부저 제어 실습
+## 5.1. 회로 연결
+![image](https://github.com/user-attachments/assets/9f6cc9ac-121f-41b3-9fd2-923aeb2e5fa4)
+## 5.2. 실행 코드
+![image](https://github.com/user-attachments/assets/acf9cb43-c9a2-427d-ab18-ef431bd89a8a)
+## 5.3. 실습 결과
+
+https://github.com/user-attachments/assets/321a76b6-f294-4e46-9ad3-60c345209e8e
+
+* **소리 필수!**
+
+# 6. 능동 부저 Subscriber 실습
+## 6.1. 실행 코드
+![image](https://github.com/user-attachments/assets/2f017daa-8153-4093-a54a-fa304ed97f56)
+![image](https://github.com/user-attachments/assets/8eacc7fd-e771-4704-80d7-2e59c45f0b04)
+## 6.2. 실습 결과
+![image](https://github.com/user-attachments/assets/acad7c25-6abf-497b-be49-2cf9da3b26c1)
+![image](https://github.com/user-attachments/assets/b1ddddd0-b651-4851-a34b-479346456650)
+
+https://github.com/user-attachments/assets/96a2f806-2aa3-4254-a1e0-e20602228448
+
+* **소리 필수!**
+
+# 7. 오류 및 해결법
+* 코드들 실행 할 때 SSID와 비밀번호 꼭 입력하고 하기!
+* MQTT Connection 화면에서 연결이 안된다면 Host를 'test.mosquitto.org'로 바꿔서 해보면 될 것이다.
+* 초음파 센서 Publish 실습 할 때 MQTT를 실행하고 Explorer 화면에서 검색에다가 꼭 'user1/esp32/ultra'를 입력해야 결과를 확인 할 수 있다.
+* 능동 부저 Subscriber 실습 할 때 MQTT를 실행하고 Topic 칸에 'user1/esp32/ultra' 라고 쓰여있을 것이다. 뒤에 ultra만 buzzer로 바꿔주면 된다.
