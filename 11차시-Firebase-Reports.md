@@ -58,6 +58,9 @@
 ![image](https://github.com/user-attachments/assets/38fc48d1-ffc7-47ab-8abe-b63944a9f89c)
 ## 4.3. 실행 결과 🎥
 
+https://github.com/user-attachments/assets/9b71b34a-bbd4-4d63-ae7e-d96fc3e7d90a
+
+
 # 5. 조도 센서로 인한 값의 변화를 시리얼 모니터로 확인하는 실습 🔧
 ## 5.1. 실행 코드 📃
 ![image](https://github.com/user-attachments/assets/8cc3e30b-1299-4bee-950e-bae945467a38)
@@ -72,6 +75,9 @@ https://github.com/user-attachments/assets/66a0a386-f5a2-4744-b820-64f7331db333
 ![image](https://github.com/user-attachments/assets/4ae17ee4-5813-423c-9828-d5ff21ed2982)
 ## 6.2. 실행 결과 🎥
 
+https://github.com/user-attachments/assets/0cd2bac2-dbcd-4ba0-9544-30c27f72f612
+
+
 # 7. EPS32에 시간대별로 저장된 빛 센서의 변화량을 실시간으로 표시해 주는 앱 실습 🔧
 ## 7.1. 실행 코드 📃
 ![image](https://github.com/user-attachments/assets/31377082-f5d3-4252-b5ca-ca17fcb38202)
@@ -79,6 +85,7 @@ https://github.com/user-attachments/assets/66a0a386-f5a2-4744-b820-64f7331db333
 ![image](https://github.com/user-attachments/assets/875f14bd-d2fb-48e0-af14-3f4c9e0b3efc)
 ![image](https://github.com/user-attachments/assets/de81c7bd-e3b8-40a1-8946-15b4bb6990b4)
 ## 7.2. 실행 결과 🎥
+![image](https://github.com/user-attachments/assets/c5ebfc4a-37f4-491e-92ea-033be8c606ea)
 
 
 
