@@ -52,33 +52,33 @@
 # 4. Firebase를 이용하여 ESP32 내장 LED 키고 끄기 실습
 ## 4.1. 회로 연결
 ![image](https://github.com/user-attachments/assets/49301678-2c70-4562-9c43-6c6492f74c31)
-## 4.2. 실행 코드
+## 4.2. 실행 코드 📃
 ![image](https://github.com/user-attachments/assets/95422ab4-54e7-4481-9c25-bfee6e56ac00)
 ![image](https://github.com/user-attachments/assets/95ccb498-5d47-41a3-98b6-91ba10d943cd)
 ![image](https://github.com/user-attachments/assets/38fc48d1-ffc7-47ab-8abe-b63944a9f89c)
-## 4.3. 실행 결과
+## 4.3. 실행 결과 🎥
 
 # 5. 조도 센서로 인한 값의 변화를 시리얼 모니터로 확인하는 실습
-## 5.1. 실행 코드
+## 5.1. 실행 코드 📃
 ![image](https://github.com/user-attachments/assets/8cc3e30b-1299-4bee-950e-bae945467a38)
-## 5.2. 실행 결과
+## 5.2. 실행 결과 🎥
 
 https://github.com/user-attachments/assets/66a0a386-f5a2-4744-b820-64f7331db333
 
 # 6. ESP32의 타임스탬프를 사용하여 Firebase 실시간 데이터베이스에 데이터 로깅하는 실습
-## 6.1. 실행 코드
+## 6.1. 실행 코드 📃
 ![image](https://github.com/user-attachments/assets/bd89a320-45ca-4b87-84f9-80501962a797)
 ![image](https://github.com/user-attachments/assets/3f9264c7-371b-49aa-bf90-cbb2578cafdf)
 ![image](https://github.com/user-attachments/assets/4ae17ee4-5813-423c-9828-d5ff21ed2982)
-## 6.2. 실행 결과
+## 6.2. 실행 결과 🎥
 
 # 7. EPS32에 시간대별로 저장된 빛 센서의 변화량을 실시간으로 표시해 주는 앱 실습
-## 7.1. 실행 코드
+## 7.1. 실행 코드 📃
 ![image](https://github.com/user-attachments/assets/31377082-f5d3-4252-b5ca-ca17fcb38202)
 ![image](https://github.com/user-attachments/assets/90037a61-b416-46d8-967e-98f59f17a3d9)
 ![image](https://github.com/user-attachments/assets/875f14bd-d2fb-48e0-af14-3f4c9e0b3efc)
 ![image](https://github.com/user-attachments/assets/de81c7bd-e3b8-40a1-8946-15b4bb6990b4)
-## 7.2. 실행 결과
+## 7.2. 실행 결과 🎥
 
 
 
