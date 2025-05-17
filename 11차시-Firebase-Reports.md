@@ -50,3 +50,10 @@
 * 다양한 플랫폼과 연동 가능
 * 실시간 환경 인식에 적합하다.
 # 4. Firebase를 이용하여 ESP32 내장 LED 키고 끄기 실습
+## 4.1. 실행 코드
+![image](https://github.com/user-attachments/assets/95422ab4-54e7-4481-9c25-bfee6e56ac00)
+![image](https://github.com/user-attachments/assets/95ccb498-5d47-41a3-98b6-91ba10d943cd)
+![image](https://github.com/user-attachments/assets/38fc48d1-ffc7-47ab-8abe-b63944a9f89c)
+## 4.2. 실행 결과
+
+
