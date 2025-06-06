@@ -30,3 +30,23 @@
   * 활용 사례: 인구, 경제, 사회 통계 API
   * 특징: 대규모 데이터셋 제공, 주제별 통계 지원
 # 2. OLED 디스플레이에 아이콘 표시 실습
+## 2.1. 회로 연결
+![image](https://github.com/user-attachments/assets/a26d9c3b-6d2c-4152-bb5a-ce74ceac3a28)
+## 2.2. 아이콘 그림 준비
+* 실습에 활용할 그림들
+![image](https://github.com/user-attachments/assets/9ede1749-9c00-497a-82d5-76575a95294e)
+
+* [이미지 변환 사이트](https://javl.github.io/image2cpp/)에 들어가서 사이즈를 32x32로 바꿔준다
+
+
+![image](https://github.com/user-attachments/assets/da9a4019-d354-4a3c-ab2c-0c60496a6ce1)
+![image](https://github.com/user-attachments/assets/7a15b2e4-e855-4195-b2a8-004d673c6e10)
+
+* Generate Code를 누르면 각 아이콘들 마다 코드가 나올텐데 그 코드들을 아두이노 새 탭 "images.h"로 만들어서 그 창에다가 코드를 입력해놓는다.
+
+![image](https://github.com/user-attachments/assets/e3766e86-1d8c-4b1d-9f04-532da08ec028)
+![image](https://github.com/user-attachments/assets/31f6539c-5668-403a-9a8d-60174e5c9073)
+
+
+![image](https://github.com/user-attachments/assets/0c64a0f9-893e-46c5-b870-f488a6b2d1c4)
+## 2.3. 활용 코드
