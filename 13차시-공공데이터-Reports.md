@@ -30,9 +30,9 @@
   * 활용 사례: 인구, 경제, 사회 통계 API
   * 특징: 대규모 데이터셋 제공, 주제별 통계 지원
 # 2. OLED 디스플레이에 아이콘 표시 실습 🔧
-## 2.1. 회로 연결 
+## 2.1. 회로 연결 ⚙️
 ![image](https://github.com/user-attachments/assets/a26d9c3b-6d2c-4152-bb5a-ce74ceac3a28)
-## 2.2. 아이콘 그림 준비
+## 2.2. 아이콘 그림 준비 🎞️
 * 실습에 활용할 그림들
 ![image](https://github.com/user-attachments/assets/9ede1749-9c00-497a-82d5-76575a95294e)
 
@@ -49,7 +49,7 @@
 
 
 ![image](https://github.com/user-attachments/assets/0c64a0f9-893e-46c5-b870-f488a6b2d1c4)
-## 2.3. 실행 코드
+## 2.3. 실행 코드 
 ![image](https://github.com/user-attachments/assets/cc098ade-c284-48a8-84c5-f3769b5022f3)
 ![image](https://github.com/user-attachments/assets/06b35b51-953b-4b99-bdd8-389ea92407c0)
 ## 2.4. 실행 결과
