@@ -49,20 +49,20 @@
 
 
 ![image](https://github.com/user-attachments/assets/0c64a0f9-893e-46c5-b870-f488a6b2d1c4)
-## 2.3. 실행 코드 
+## 2.3. 실행 코드 📜
 ![image](https://github.com/user-attachments/assets/cc098ade-c284-48a8-84c5-f3769b5022f3)
 ![image](https://github.com/user-attachments/assets/06b35b51-953b-4b99-bdd8-389ea92407c0)
-## 2.4. 실행 결과
+## 2.4. 실행 결과 🎥
 ![d](https://github.com/user-attachments/assets/85af01cf-f626-415e-867d-cadaca194b67)
 
-# 3. OLED display에 미세먼지 상태표시 실습
-## 3.1. 실행 코드
+# 3. OLED display에 미세먼지 상태표시 실습 🔧
+## 3.1. 실행 코드 📜
 ![image](https://github.com/user-attachments/assets/a65b7c60-8b51-4d37-8c92-511d29344d90)
 ![image](https://github.com/user-attachments/assets/3413d604-3d4d-452e-b72f-6d6677f96810)
 ![image](https://github.com/user-attachments/assets/68029fc6-ec46-49c3-9d1d-9260f8449a01)
 ![image](https://github.com/user-attachments/assets/a5756be1-88d5-412c-a7cc-0137421eae53)
 ![image](https://github.com/user-attachments/assets/73ffce24-530b-4d9b-be9a-9620b15765fb)
-## 3.2. 코드 설명
+## 3.2. 코드 설명 📝
 ### 3.2.1. 라이브러리
     #include <Wire.h>
     #include <Adafruit_GFX.h>
@@ -133,5 +133,5 @@
       display.println(" ug/m^3");             // 미세먼지 농도
     }
 * 날짜, 시간, 미세먼지 농도를 OLED에 출력.
-## 3.3. 실행 결과
+## 3.3. 실행 결과 🎥
 ![c](https://github.com/user-attachments/assets/796467cc-2f23-4cad-a1bb-61096dde9066)
