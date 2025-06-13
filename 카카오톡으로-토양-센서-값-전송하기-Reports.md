@@ -16,9 +16,9 @@
 * 세분화된 접근 권한 (scope 설정 가능)
 * 토큰 만료/갱신 가능
 # 2. 카카오톡으로 토양 센서 값 보내는 실습 🔧
-## 2.1. 회로 연결
+## 2.1. 회로 연결 ⚙️
 ![image](https://github.com/user-attachments/assets/262ec9ab-fad5-481c-adbe-b62f1d69aae7)
-## 2.2. 준비 과정
+## 2.2. 준비 과정 📝
 * 1. 카카오톡 개발자 사이트 가입하기  [카카오톡 개발자 사이트](https://developers.kakao.com/)
   * 로그인을 한 뒤 내 애플리케이션 -> 애플리케이션 추가하기
 * 2. 추가를 성공하면 앱 설정에 들어갈 수 있다. 설정에서 앱 키 항목을 누르면 Rest API를 확인할 수 있다.
@@ -35,12 +35,12 @@
 application/x-www-form-urlencoded" -d "grant_type=authorization_code" -d 
 "client_id=${REST_API_KEY}" --data-urlencode "redirect_uri=${REDIRECT_URI}" -d 
 "code=${AUTHORIZE_CODE}"를 입력하고 실행하면 Access 토큰과 Refresh 토큰 둘 다 받을 수 있을 것이다.
-## 2.3. 실행 코드
+## 2.3. 실행 코드 📜
 ![image](https://github.com/user-attachments/assets/0fca2e78-76cd-47e3-bf99-46b2938ca91c)
 ![image](https://github.com/user-attachments/assets/0b93f468-b916-4d9d-8e45-bb01624e04e8)
 ![image](https://github.com/user-attachments/assets/a2a20e95-df45-4ae8-befc-d61cc52f5e25)
 ![image](https://github.com/user-attachments/assets/9c284315-051c-4f4a-814f-43f252a0cba8)
-## 2.4. 실행 결과
+## 2.4. 실행 결과 🎥
 ![image](https://github.com/user-attachments/assets/c4c4dc45-03b7-46e6-8e4d-91737a43726f)
 
 
