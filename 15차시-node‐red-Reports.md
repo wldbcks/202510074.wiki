@@ -80,7 +80,7 @@ debug 하나 더 추가 후 아래와 같이 설정
 
 **_function 노드_**
 
-반말로 인사하는 노드 만들기
+* 반말로 인사하는 노드 만들기
 
 inject 설정
 
@@ -89,4 +89,27 @@ inject 설정
 
 
 function 설정
+
+![image](https://github.com/user-attachments/assets/0cfe6dfa-418a-4be3-a72c-a175df093738)
+
+
+결과
+
+![image](https://github.com/user-attachments/assets/16a46a51-f813-4e50-87b9-fe60d1d956e4)
+
+
+* 숫자 더하는 노드 만들기
+
+inject 설정
+
+![image](https://github.com/user-attachments/assets/e0bef597-9fa9-4012-901c-edc67a43819a)
+
+function 설정
+
+![image](https://github.com/user-attachments/assets/9944f705-2882-488d-ac79-af19a098c3e9)
+
+결과
+
+![image](https://github.com/user-attachments/assets/cc554475-10f0-4dd8-8171-03f0e2ff6adc)
+![image](https://github.com/user-attachments/assets/ae0d9fe4-79b0-4de5-996d-bae573956e7d)
 
