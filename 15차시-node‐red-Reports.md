@@ -54,3 +54,39 @@
 
 결과 확인
 
+![image](https://github.com/user-attachments/assets/4638abb6-af78-46d3-b914-6b19969950c5)
+
+
+각각 속성값 전달
+
+
+inject 노드 수정
+
+![image](https://github.com/user-attachments/assets/b5ef370b-ae44-46e1-bd31-b7a6dcc9cc06)
+
+debug 하나 추가 후 아래와 같이 설정
+
+![image](https://github.com/user-attachments/assets/c0e955af-07a6-4fdd-8efc-cf9a24c6be85)
+
+![image](https://github.com/user-attachments/assets/6722a304-aba9-47ed-8caf-609bd6bf11cd)
+
+debug 하나 더 추가 후 아래와 같이 설정
+
+![image](https://github.com/user-attachments/assets/76a8f84f-cf60-436b-a0f8-17a62062dfd9)
+
+![image](https://github.com/user-attachments/assets/64d53f1e-a719-4bcf-b640-299d984accda)
+
+![image](https://github.com/user-attachments/assets/1b6afccb-9a9a-4502-983f-bd08a775dd0a)
+
+**_function 노드_**
+
+반말로 인사하는 노드 만들기
+
+inject 설정
+
+
+![image](https://github.com/user-attachments/assets/e4ac40b1-4bdf-4956-996b-e0ee083131a8)
+
+
+function 설정
+
